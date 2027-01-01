@@ -1,0 +1,247 @@
+[
+  {
+    "file": "opening.jpg",
+    "hms": "00:02:18",
+    "sec": 138,
+    "caption": "《中国纵深》开场主视觉",
+    "bytes": 97504
+  },
+  {
+    "file": "cave-msg.jpg",
+    "hms": "00:13:55",
+    "sec": 835,
+    "caption": "广西凤山男子在7米深山洞中编辑给房东的求救微信",
+    "bytes": 80290
+  },
+  {
+    "file": "cave-rescue.jpg",
+    "hms": "00:14:45",
+    "sec": 885,
+    "caption": "扔出手机成功发出求救后消防队现场救援画面",
+    "bytes": 69081
+  },
+  {
+    "file": "sun-wukong.jpg",
+    "hms": "00:44:25",
+    "sec": 2665,
+    "caption": "中国式人机关系隐喻：孙悟空调用各路垂直神仙",
+    "bytes": 187082
+  },
+  {
+    "file": "wan-weigang.jpg",
+    "hms": "00:45:02",
+    "sec": 2702,
+    "caption": "万维钢：一个不那么聪明的人驾驭一群更聪明的人",
+    "bytes": 130564
+  },
+  {
+    "file": "workbuddy-desk.jpg",
+    "hms": "00:49:10",
+    "sec": 2950,
+    "caption": "罗振宇用腾讯 WorkBuddy 搭建的跨年演讲工作台",
+    "bytes": 116371
+  },
+  {
+    "file": "ai-in-human.jpg",
+    "hms": "00:51:32",
+    "sec": 3092,
+    "caption": "此处犹是人间，众神听你召唤",
+    "bytes": 105050
+  },
+  {
+    "file": "voice-verbose.jpg",
+    "hms": "01:07:45",
+    "sec": 4065,
+    "caption": "跟 AI 说话，啰嗦，反而是另一种精确",
+    "bytes": 97171
+  },
+  {
+    "file": "ustc-chenkong.jpg",
+    "hms": "01:28:50",
+    "sec": 5330,
+    "caption": "陈控（中国科大副研究员）：废料变1.2亿杀菌剂",
+    "bytes": 89213
+  },
+  {
+    "file": "ustc-fire-test.jpg",
+    "hms": "01:31:55",
+    "sec": 5515,
+    "caption": "罗振宇不戴手套托着3.5毫米阻燃材料测试1400℃火焰",
+    "bytes": 79852
+  },
+  {
+    "file": "bgi-box.jpg",
+    "hms": "01:34:20",
+    "sec": 5660,
+    "caption": "深圳华大基因解读大盒子：一份基因数据解读一辈子",
+    "bytes": 98455
+  },
+  {
+    "file": "lifespan-asset.jpg",
+    "hms": "01:37:25",
+    "sec": 5845,
+    "caption": "寿命就是资产——长寿科学家何为无",
+    "bytes": 86975
+  },
+  {
+    "file": "accio-aniu.jpg",
+    "hms": "01:43:15",
+    "sec": 6195,
+    "caption": "1688 Accio 阿牛主动提醒英国智能眼镜独家代理风险",
+    "bytes": 66119
+  },
+  {
+    "file": "nangang-old.jpg",
+    "hms": "01:48:35",
+    "sec": 6515,
+    "caption": "昔日钢厂工人头戴看火镜、脖挂毛巾的危险作业",
+    "bytes": 77616
+  },
+  {
+    "file": "nangang-smart.jpg",
+    "hms": "01:49:45",
+    "sec": 6585,
+    "caption": "南钢智能化车间：300+AI模型与一线自建轻应用",
+    "bytes": 233304
+  },
+  {
+    "file": "nangang-train.jpg",
+    "hms": "01:50:55",
+    "sec": 6655,
+    "caption": "南钢5座高炉铁水运输由 AI 每分钟动态调度",
+    "bytes": 147796
+  },
+  {
+    "file": "wens-farm.jpg",
+    "hms": "01:54:15",
+    "sec": 6855,
+    "caption": "温氏食品现代化养猪基地：农户毛利离散度降20%",
+    "bytes": 203280
+  },
+  {
+    "file": "socrates-luban.jpg",
+    "hms": "01:55:00",
+    "sec": 6900,
+    "caption": "苏格拉底 AI vs 鲁班 AI：中美 AI 路径对比",
+    "bytes": 111711
+  },
+  {
+    "file": "open-source.jpg",
+    "hms": "01:58:00",
+    "sec": 7080,
+    "caption": "开源：中国 AI 的另一条道路",
+    "bytes": 112546
+  },
+  {
+    "file": "prompt-2031.jpg",
+    "hms": "02:01:45",
+    "sec": 7305,
+    "caption": "来自2031年的一封信：跨年原屏完整提示词",
+    "bytes": 137962
+  },
+  {
+    "file": "hqb-pcb.jpg",
+    "hms": "02:11:50",
+    "sec": 7910,
+    "caption": "华强北电路板拼单示意图：5块打样只需几块钱",
+    "bytes": 162806
+  },
+  {
+    "file": "hqb-speed.jpg",
+    "hms": "02:10:35",
+    "sec": 7835,
+    "caption": "深圳速度：上午设计，下午打样，次日量产，一周出海",
+    "bytes": 85940
+  },
+  {
+    "file": "wanzhou-scale.jpg",
+    "hms": "02:19:20",
+    "sec": 8360,
+    "caption": "在中国，庞大规模，让小事也值得做",
+    "bytes": 98144
+  },
+  {
+    "file": "desert-combo.jpg",
+    "hms": "02:26:10",
+    "sec": 8770,
+    "caption": "乌兰布和沙漠生态闭环：丰富的组合让旧资源产生新价值",
+    "bytes": 107818
+  },
+  {
+    "file": "huawei-qiankun.jpg",
+    "hms": "02:27:45",
+    "sec": 8865,
+    "caption": "华为智能汽车解决方案：26品牌62车型、196亿8030万4475公里",
+    "bytes": 96253
+  },
+  {
+    "file": "factory-3q.jpg",
+    "hms": "02:37:50",
+    "sec": 9470,
+    "caption": "2027 参观工厂必带三问法",
+    "bytes": 109316
+  },
+  {
+    "file": "zhongshan-hosp.jpg",
+    "hms": "02:47:30",
+    "sec": 10050,
+    "caption": "复旦附属中山医院心内科候诊区扫码 AI 预问诊实拍",
+    "bytes": 110359
+  },
+  {
+    "file": "personal-site.jpg",
+    "hms": "02:55:45",
+    "sec": 10545,
+    "caption": "罗振宇个人网站 luozhenyudedao.com 四大进度条",
+    "bytes": 88146
+  },
+  {
+    "file": "wanghong-board.jpg",
+    "hms": "03:03:50",
+    "sec": 11030,
+    "caption": "数学家王虹的粉笔黑板公式：不可复制的孤本",
+    "bytes": 92750
+  },
+  {
+    "file": "handcraft-ppt.jpg",
+    "hms": "03:05:25",
+    "sec": 11125,
+    "caption": "现场手搓古法 PPT：用自我的力量生成自我",
+    "bytes": 115151
+  },
+  {
+    "file": "yuling-school.jpg",
+    "hms": "03:14:10",
+    "sec": 11650,
+    "caption": "陈行甲兑现两年前约定送玉玲重返校园",
+    "bytes": 137030
+  },
+  {
+    "file": "book-hejiang.jpg",
+    "hms": "03:41:15",
+    "sec": 13275,
+    "caption": "何江《成为世界的少数派》与哈佛毕业典礼演讲",
+    "bytes": 106475
+  },
+  {
+    "file": "book-silicon.jpg",
+    "hms": "03:43:45",
+    "sec": 13425,
+    "caption": "《硅基经济学》：爱的经济学定义，就是拒绝压缩",
+    "bytes": 104362
+  },
+  {
+    "file": "book-leesedol.jpg",
+    "hms": "03:47:45",
+    "sec": 13665,
+    "caption": "李世石《我仍有最佳一手》：在 AI 时代，重新落子",
+    "bytes": 95077
+  },
+  {
+    "file": "finale-heart.jpg",
+    "hms": "03:52:20",
+    "sec": 13940,
+    "caption": "全篇终极收束：困境有困境的尺寸，我心有我心的纵深",
+    "bytes": 104432
+  }
+]
